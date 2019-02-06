@@ -1,3 +1,5 @@
+`C:\Program Files (x86)\Steam\steamapps\common\Kerbal Space Program\GameData`
+
 * [DMPClient.zip](https://mega.nz/#!zpMzVCzS!JkmUjh0Ji8hc1x7qwtEuY3XssLBYeNwZKKU4gjcpxO0)
 * [DockingPortAlignment-6.8.2.zip](https://mega.nz/#!WxcnHaJT!qtDX8HPyuMm9ZSmXYPf4mtIX-GcakbUgnXefCBkGibc)
 * [FuelCellTweaks-ksp1.5-1.0.5.zip](https://mega.nz/#!KpMzxYQZ!XxD4jXxU1EFk0dZFvrwq_Zx1M2Mmi7SNaaw_9poOuY8)
