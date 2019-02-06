@@ -1,8 +1,9 @@
+**Glisser les mods décompresser directement dans le dossier GameData** <br>
 `C:\Program Files (x86)\Steam\steamapps\common\Kerbal Space Program\GameData`
 
 ### Le pack complet
 
-* [Le pack](https://mega.nz/#F!Ph0w3aCb!s_WMdjFFjgZKckjw2iClAw)
+* [**Le pack**](https://mega.nz/#F!Ph0w3aCb!s_WMdjFFjgZKckjw2iClAw)
 
 ### Un par un 
 
