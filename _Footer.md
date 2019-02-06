@@ -1,1 +1,1 @@
-**Server actuellement en version test**
+**Serveur actuellement en version test**
