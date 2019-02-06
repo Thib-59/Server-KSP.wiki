@@ -2,7 +2,7 @@
 
 ### Le pack complet
 
-[Le pack](https://mega.nz/#F!Ph0w3aCb!s_WMdjFFjgZKckjw2iClAw)
+* [Le pack](https://mega.nz/#F!Ph0w3aCb!s_WMdjFFjgZKckjw2iClAw)
 
 ### Un par un 
 
