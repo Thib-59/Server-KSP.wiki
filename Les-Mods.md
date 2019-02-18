@@ -1,11 +1,11 @@
-**Remplace ton dossier GameData par ce dossier "prêt à l'emploi"** <br>
+**Remplacer le dossier GameData par ce dossier "prêt à l'emploi"** <br>
 `C:\Program Files (x86)\Steam\steamapps\common\Kerbal Space Program\GameData`
 
 * **[GameData](https://mega.nz/#!ywEFja5Q!83df-KpEs8Y8AqQDcsTl276CCJLaLPBlDJq5rK6JRcI)**
 
 
 
-**Glisser les mods décompresser directement dans le dossier GameData** <br>
+**Ou Glisser les mods décompresser directement dans le dossier GameData** <br>
 `C:\Program Files (x86)\Steam\steamapps\common\Kerbal Space Program\GameData`
 
 ### Le pack complet
