@@ -1,4 +1,5 @@
 Dans la fenêtre **DarkMultiPlayer**<br>
+<br>
 **1.** Rentrer votre Pseudonyme<br>
 **2.** Cliquer sur Add pour ajouter le serveur<br>
 **3.** Rentrer les éléments suivants :   <br>
